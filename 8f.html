@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Denomination</title>
+</head>
+<body>
+    <script>
+        // Use prompt to get the amount and convert it to an integer
+        let amount = parseInt(prompt("Enter the deposited amount:"));
+
+        // Calculate 100s
+        let n100 = Math.floor(amount / 100);
+        amount %= 100;
+
+        // Calculate 50s
+        let n50 = Math.floor(amount / 50);
+        amount %= 50;
+
+        // Calculate 20s
+        let n20 = Math.floor(amount / 20);
+        amount %= 20;
+
+        // Calculate 10s
+        let n10 = Math.floor(amount / 10);
+        amount %= 10;
+
+        // Calculate 5s
+        let n5 = Math.floor(amount / 5);
+        amount %= 5;
+
+        // Remaining amount becomes 1s (and 2s if needed)
+        let n2 = Math.floor(amount / 2);
+        let n1 = amount % 2;
+
+        // Output the results to the document
+        document.write(n100 + " - 100's <br>");
+        document.write(n50 + " - 50's <br>");
+        document.write(n20 + " - 20's <br>");
+        document.write(n10 + " - 10's <br>");
+        document.write(n5 + " - 5's <br>");
+        document.write(n2 + " - 2's <br>");
+        document.write(n1 + " - 1's <br>");
+    </script>
+</body>
+</html>
